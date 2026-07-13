@@ -315,7 +315,6 @@
       "announcement": "Announcement",
       "announcement_bar": "Announcement bar"
     },
-
     "header": {
       "announcement": "Announcement",
       "menu": "Menu",
@@ -462,7 +461,7 @@
         "bottom_description": {
           "label": "Bottom description",
           "default": "<p>Raise a glass with us and experience the charm of Italy's boutique wineries, right here in Singapore.</p>"
-        },
+        }
       },
       "presets": {
         "name": "How to Book"
@@ -619,6 +618,13 @@
       "max_characters": "{{ max_chars }} characters max",
       "send_on": "YYYY-MM-DD",
       "send_on_label": "Send on (optional)"
+    }
+  },
+  "shopify": {
+    "checkout": {
+      "shop_policies": {
+        "refund_policy": "Returns & Refund Policy"
+      }
     }
   }
 }
