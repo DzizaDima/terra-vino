@@ -51,7 +51,8 @@
             "text_alignment": "center",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
-          }
+          },
+          "disabled": true
         },
         "slide_Kn3Wg7": {
           "type": "slide",
@@ -94,9 +95,30 @@
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
           }
+        },
+        "slide_ie4LkH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/SG61_Banner_FINAL.png",
+            "image_overlay_opacity": 0,
+            "announcement": "",
+            "caption": "",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
         }
       },
       "block_order": [
+        "slide_ie4LkH",
         "slide_cBUbTb",
         "slide_NpePrJ",
         "slide_Kn3Wg7",
