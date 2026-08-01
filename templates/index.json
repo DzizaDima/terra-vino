@@ -12,6 +12,26 @@
     "slideshow_c9MyHQ": {
       "type": "slideshow",
       "blocks": {
+        "slide_ie4LkH": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/SG61_Banner_FINAL.png",
+            "image_overlay_opacity": 0,
+            "announcement": "",
+            "caption": "",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
+        },
         "slide_cBUbTb": {
           "type": "slide",
           "name": "Boutique Italian Wines",
@@ -35,6 +55,7 @@
         },
         "slide_NpePrJ": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Discover_Italy_Bundles_2752x1536_GEM.png",
             "image_overlay_opacity": 0,
@@ -51,8 +72,7 @@
             "text_alignment": "center",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
-          },
-          "disabled": true
+          }
         },
         "slide_Kn3Wg7": {
           "type": "slide",
@@ -95,26 +115,6 @@
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
           }
-        },
-        "slide_ie4LkH": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/SG61_Banner_FINAL.png",
-            "image_overlay_opacity": 0,
-            "announcement": "",
-            "caption": "",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "bottom-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
-          }
         }
       },
       "block_order": [
@@ -127,7 +127,7 @@
       "name": "t:sections.slideshow.presets.name",
       "settings": {
         "layout": "full_bleed",
-        "slide_height": "medium",
+        "slide_height": "adapt_image",
         "slider_visual": "dots",
         "auto_rotate": true,
         "change_slides_speed": 5,
