@@ -14,6 +14,7 @@
       "blocks": {
         "slide_ie4LkH": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/SG61_Banner_FINAL.png",
             "image_overlay_opacity": 0,
