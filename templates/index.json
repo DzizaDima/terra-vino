@@ -12,6 +12,28 @@
     "slideshow_c9MyHQ": {
       "type": "slideshow",
       "blocks": {
+        "slide_ie4LkH": {
+          "type": "slide",
+          "name": "Merry Christmas from Terra Vino!",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Christmas_hero_banner_v2.png",
+            "image_overlay_opacity": 0,
+            "announcement": "",
+            "caption": "",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Shop the Christmas Promotions!",
+            "link": "shopify://collections/christmas-2026",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-2"
+          }
+        },
         "slide_cBUbTb": {
           "type": "slide",
           "name": "Boutique Italian Wines",
@@ -28,27 +50,6 @@
             "button_style_secondary": false,
             "show_text_box": false,
             "box_align": "middle-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-2"
-          }
-        },
-        "slide_ie4LkH": {
-          "type": "slide",
-          "name": "Merry Christmas from Terra Vino!",
-          "settings": {
-            "image": "shopify://shop_images/Christmas_hero_banner_v2.png",
-            "image_overlay_opacity": 0,
-            "announcement": "",
-            "caption": "",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "Shop the Christmas Promotions!",
-            "link": "shopify://collections/christmas-2026",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "bottom-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
@@ -98,8 +99,8 @@
         }
       },
       "block_order": [
-        "slide_cBUbTb",
         "slide_ie4LkH",
+        "slide_cBUbTb",
         "slide_Kn3Wg7",
         "slide_V6wLhQ"
       ],
