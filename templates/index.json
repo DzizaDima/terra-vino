@@ -15,7 +15,6 @@
         "slide_ie4LkH": {
           "type": "slide",
           "name": "Merry Christmas from Terra Vino!",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Christmas_hero_banner_v2.png",
             "image_overlay_opacity": 0,
