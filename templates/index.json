@@ -14,23 +14,23 @@
       "blocks": {
         "slide_ie4LkH": {
           "type": "slide",
-          "disabled": true,
+          "name": "Merry Christmas from Terra Vino!",
           "settings": {
-            "image": "shopify://shop_images/SG61_Banner_FINAL.png",
+            "image": "shopify://shop_images/Christmas_hero_banner_v2.png",
             "image_overlay_opacity": 0,
             "announcement": "",
             "caption": "",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
-            "button_label": "",
-            "link": "",
+            "button_label": "Shop the Christmas Promotions!",
+            "link": "shopify://collections/christmas-2026",
             "button_style_secondary": false,
             "show_text_box": false,
             "box_align": "bottom-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
+            "color_scheme": "scheme-2"
           }
         },
         "slide_cBUbTb": {
