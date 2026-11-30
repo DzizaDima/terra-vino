@@ -407,14 +407,14 @@
         "heading_b3LPPF": {
           "type": "heading",
           "settings": {
-            "heading": "Shop Online – <em>Free Delivery</em>  Above $200",
+            "heading": "Shop Online – <em>Free Delivery</em> &nbsp;Above $300",
             "heading_size": "hxl"
           }
         },
         "text_ALRNxN": {
           "type": "text",
           "settings": {
-            "text": "<p>Enjoy a seamless shopping experience. Orders over S$200 come with free islandwide delivery, and every bottle is stored in temperature-controlled facilities to ensure perfect condition when it reaches you.</p>",
+            "text": "<p>Enjoy a seamless shopping experience. Orders over S$300 come with free islandwide delivery, and every bottle is stored in temperature-controlled facilities to ensure perfect condition when it reaches you.</p>",
             "text_style": "body"
           }
         }
