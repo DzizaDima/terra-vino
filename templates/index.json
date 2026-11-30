@@ -15,6 +15,7 @@
         "slide_ie4LkH": {
           "type": "slide",
           "name": "Merry Christmas from Terra Vino!",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Christmas_hero_banner_v4.png",
             "image_overlay_opacity": 0,
@@ -23,10 +24,31 @@
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
-            "button_label": "Shop the Christmas Promotions!",
+            "button_label": "Shop for Christmas!",
             "link": "shopify://collections/christmas-2026",
             "button_style_secondary": false,
             "show_text_box": false,
+            "box_align": "bottom-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-2"
+          }
+        },
+        "slide_Kn3Wg7": {
+          "type": "slide",
+          "name": "CLEARANCE SALE",
+          "settings": {
+            "image": "shopify://shop_images/Clearance_Sale_Banner.png",
+            "image_overlay_opacity": 0,
+            "announcement": "30% OFF ON SELECTED LABELS",
+            "caption": "",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "Shop Now",
+            "link": "shopify://collections/clearance-sale",
+            "button_style_secondary": false,
+            "show_text_box": true,
             "box_align": "bottom-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
@@ -49,27 +71,6 @@
             "button_style_secondary": false,
             "show_text_box": false,
             "box_align": "middle-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-2"
-          }
-        },
-        "slide_Kn3Wg7": {
-          "type": "slide",
-          "name": "CLEARANCE SALE",
-          "settings": {
-            "image": "shopify://shop_images/Clearance_Sale_Banner.png",
-            "image_overlay_opacity": 0,
-            "announcement": "30% OFF ON SELECTED LABELS",
-            "caption": "",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "Shop Now",
-            "link": "shopify://collections/clearance-sale",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-2"
@@ -99,8 +100,8 @@
       },
       "block_order": [
         "slide_ie4LkH",
-        "slide_cBUbTb",
         "slide_Kn3Wg7",
+        "slide_cBUbTb",
         "slide_V6wLhQ"
       ],
       "name": "t:sections.slideshow.presets.name",
