@@ -54,27 +54,6 @@
             "color_scheme": "scheme-2"
           }
         },
-        "slide_NpePrJ": {
-          "type": "slide",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/Discover_Italy_Bundles_2752x1536_GEM.png",
-            "image_overlay_opacity": 0,
-            "announcement": "Up to 18% discount applied!!",
-            "caption": "<strong>Created just for YOU!</strong>",
-            "heading": "<strong>The Discover Italy Bundles</strong>",
-            "heading_size": "hxl",
-            "subheading": "<strong>Discover Italy, one box at a time!</strong>",
-            "button_label": "Take me there!",
-            "link": "shopify://collections/discovery-italy-bundles",
-            "button_style_secondary": false,
-            "show_text_box": true,
-            "box_align": "bottom-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-2"
-          }
-        },
         "slide_Kn3Wg7": {
           "type": "slide",
           "name": "CLEARANCE SALE",
@@ -121,7 +100,6 @@
       "block_order": [
         "slide_ie4LkH",
         "slide_cBUbTb",
-        "slide_NpePrJ",
         "slide_Kn3Wg7",
         "slide_V6wLhQ"
       ],
