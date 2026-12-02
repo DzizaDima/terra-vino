@@ -1,0 +1,73 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_z9c9aY": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_87RecR": {
+          "type": "heading",
+          "settings": {
+            "heading": "{{ product.title }}",
+            "heading_size": "hxl",
+            "heading_image": "{{ product.featured_image }}",
+            "heading_image_width": 185,
+            "heading_image_width_mobile": 120
+          }
+        },
+        "text_hUcreJ": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.description }}"
+          }
+        }
+      },
+      "block_order": [
+        "heading_87RecR",
+        "text_hUcreJ"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 64
+      }
+    },
+    "17773741061c669bba": {
+      "type": "apps",
+      "blocks": {
+        "experiences_app_book_now_button_brjkQf": {
+          "type": "shopify://apps/experiences-app/blocks/book-now-button/0f7bacd4-dd8b-4f37-98a0-d0ca3a8c3995",
+          "settings": {
+            "use_simple_styles_mode": true,
+            "on_primary_color": "#ffffff",
+            "primary_color": "#000000",
+            "book_button_text": "",
+            "number_of_previews": 2,
+            "custom_styles": ""
+          }
+        }
+      },
+      "block_order": [
+        "experiences_app_book_now_button_brjkQf"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "rich_text_z9c9aY",
+    "17773741061c669bba"
+  ]
+}

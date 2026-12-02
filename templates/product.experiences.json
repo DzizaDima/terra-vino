@@ -50,12 +50,12 @@
           "type": "shopify://apps/experiences-app/blocks/book-now-button/0f7bacd4-dd8b-4f37-98a0-d0ca3a8c3995",
           "settings": {
             "use_simple_styles_mode": true,
-            "primary_color": "#000000",
             "on_primary_color": "#ffffff",
-            "border_radius": 0,
+            "primary_color": "#000000",
             "book_button_text": "",
             "number_of_previews": 2,
-            "custom_styles": ""
+            "timezone_toggle": false,
+            "custom_styles": ":root { --expapp-heading-font-family: theme; --expapp-text-color: theme; --expapp-button-font-weight: 700; --expapp-book-now-button-height: 2.5em; --expapp-book-now-button-min-height: 0; --expapp-book-now-button-padding: 0 1.5em; --expapp-book-now-button-font-size: 1em; --expapp-book-now-button-letter-spacing: normal; --expapp-book-info-order: location price duration; --expapp-book-info-row-border: none; --expapp-book-info-row-columns: 1fr; --expapp-book-info-row-gap: 0.4375em; --expapp-book-info-row-padding: 0 0 1em; --expapp-booknow-details-margin: 0; --expapp-book-info-value-align: left; --expapp-book-info-line-height: 1; --expapp-book-info-label-font-size: 0.875em; --expapp-book-info-label-font-weight: 700; --expapp-book-info-label-text-transform: none; --expapp-letter-spacing: theme; --expapp-book-info-label-letter-spacing: theme; --expapp-book-info-label-color: currentColor; --expapp-book-info-link-color: theme; --expapp-timeslot-info-line-height: 1; --expapp-timeslot-padding: 1em; --expapp-timeslot-previews-spacing: 0; --expapp-timeslot-previews-padding: 0; --expapp-timeslot-preview-padding: 1em; --expapp-timeslot-preview-border-width: 1px 1px 0; --expapp-timeslot-last-preview-border-width: 1px; --expapp-timeslot-first-preview-border-radius: var(--expapp-border-radius, 0.25em) var(--expapp-border-radius, 0.25em) 0 0; --expapp-timeslot-last-preview-border-radius: 0 0 var(--expapp-border-radius, 0.25em) var(--expapp-border-radius, 0.25em); --expapp-timeslot-only-preview-border-radius: var(--expapp-border-radius, 0.25em); --expapp-timeslot-columns: 1fr; --expapp-timeslot-preview-unit-horizontal-alignment: center; }\n"
           }
         }
       },
